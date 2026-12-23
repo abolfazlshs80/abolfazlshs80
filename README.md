@@ -10,6 +10,11 @@ I'm also familiar with Microservices architecture, Domain-Driven Design (DDD), a
 
 ---
 
+
+<img align="right" alt="Coding Animation" width="380"
+src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/06f21a161921919.63cd7887d0a70.gif">
+
+
 ## 🚀 About Me
 
 - 💻 3 years of professional software development experience.
